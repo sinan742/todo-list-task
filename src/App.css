@@ -1,0 +1,49 @@
+body{
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+.appcontent{
+  text-align: center;
+  width: 500px;
+  height: 400px;
+}
+
+.app{
+ 
+  background-color: black;
+  color: yellow;
+  width: 700px;
+  height: 700px;
+  border-radius: 20px;
+
+}
+.todos{
+ text-align: center;
+  width: 500px;
+  height: 50px;
+  background-color: rgb(46, 48, 49);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+gap: 60px;
+border: 6px solid black;
+border-radius: 15px;
+  
+}
+.butt{
+  margin-right: -110px;
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+
+}
+
+.list{
+    display: flex;
+  justify-content: center;
+  text-align: center;
+}
